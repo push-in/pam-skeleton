@@ -2,6 +2,10 @@
 
 All notable changes to PAM Skeleton are documented in this file.
 
+## 2.1.1 - 2026-12-02
+
+- Documentation links point to https://pamphp.com. No code changes.
+
 ## 2.1.0 - 2026-11-18
 
 - Persist products with the Arcano ORM (`pushinbr/arcano`): `Product` is an
