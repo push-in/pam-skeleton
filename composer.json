@@ -39,6 +39,7 @@
     },
     "scripts": {
         "test": "pam test . --phpunit -c phpunit.xml",
-        "migrate": "@php bin/migrate"
+        "migrate": "@php bin/migrate",
+        "post-create-project-cmd": "@php bin/post-create.php"
     }
 }

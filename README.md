@@ -6,24 +6,17 @@
 > `pam composer create-project pushinbr/nimbus-skeleton my-api`. This package
 > gets no new features; it stays installable for existing projects.
 
-## Start here
+## Existing projects
 
-This skeleton creates an application for the PAM Runtime; it does not include
-the runtime itself. Install PAM first, then create the project through PAM:
+Projects created from this starter keep working with the PAM Runtime. In the
+project directory:
 
 ```bash
-curl --proto '=https' --proto-redir '=https' --tlsv1.2 \
-    --connect-timeout 15 --max-time 60 --max-filesize 1048576 -fsSL \
-    https://pamphp.com/install | sh
-
-pam doctor
-pam init my-app
-cd my-app
 pam composer install
 mkdir -p storage && touch storage/database.sqlite
 export DB_CONNECTION=sqlite DB_DATABASE=$PWD/storage/database.sqlite
 pam composer migrate
-pam composer dev
+pam index.php
 ```
 
 The API starts at `http://127.0.0.1:3000`.
