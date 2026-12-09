@@ -2,6 +2,17 @@
 
 All notable changes to PAM Skeleton are documented in this file.
 
+## 2.1.2 - 2026-12-09
+
+- Retired: the package is marked abandoned on Packagist, with
+  `pushinbr/nimbus-skeleton` as its replacement, and the README says how to
+  start a new API with `pam init my-api --template api`.
+- `composer create-project` prints the same notice when it ends (Composer does
+  not warn about an abandoned root package) and leaves the `abandoned` flag out
+  of the new application's `composer.json`.
+- README: the "Start here" steps, which created a Nimbus app with `pam init`
+  and called a `dev` script that does not exist, became "Existing projects".
+
 ## 2.1.1 - 2026-12-02
 
 - Documentation links point to https://pamphp.com. No code changes.
