@@ -2,6 +2,12 @@
 
 All notable changes to PAM Skeleton are documented in this file.
 
+## 2.1.2 - 2026-12-09
+
+- Retired: the package is marked abandoned on Packagist, with
+  `pushinbr/nimbus-skeleton` as its replacement, and the README says how to
+  start a new API with `pam init my-api --template api`. No code changes.
+
 ## 2.1.1 - 2026-12-02
 
 - Documentation links point to https://pamphp.com. No code changes.

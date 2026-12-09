@@ -1,7 +1,10 @@
 # Pam application
 
-> This branch targets PAM API 2.0. Use the published `1.x` skeleton until the
-> PAM API 2.0 prerelease is available on Packagist.
+> **Retired.** This starter is built on `pushinbr/pam-http`, which is abandoned in
+> favour of [Nimbus](https://github.com/push-in/nimbus). Start new APIs with
+> `pam init my-api --template api`, or with
+> `pam composer create-project pushinbr/nimbus-skeleton my-api`. This package
+> gets no new features; it stays installable for existing projects.
 
 ## Start here
 

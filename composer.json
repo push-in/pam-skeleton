@@ -1,6 +1,7 @@
 {
     "name": "pushinbr/pam-skeleton",
     "description": "Production-ready starter application for the Pam runtime.",
+    "abandoned": "pushinbr/nimbus-skeleton",
     "type": "project",
     "license": "Apache-2.0",
     "keywords": [
